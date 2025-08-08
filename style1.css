@@ -1,0 +1,126 @@
+:root{
+    --main-color:#8773b8;
+    --accent-color:#915e7d;
+    --font-main:'Segoe UI',sans-serif;
+ }
+ body{
+    font-family: var(--font-main);
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+    background: linear-gradient(to right,#f0f0f0,#fafafa);
+    color: #333;
+ }
+ .main-header{
+    background-color: var(--main-color);
+    color: white;
+    padding: 1rem;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+ }
+ .nav a{
+    margin:0 10px;
+    color:white;
+    text-decoration: none;
+    transition: color 0.3s;
+ }
+ .nav a:hover{
+    color: black;
+ }
+ .hero{
+    padding: 2rem;
+    text-align: center;
+    border-bottom: #fff;
+    border-bottom: 2px solid #eee;
+ }
+ .btn{
+    padding: 0.5rem 1rem;
+    background-color: var(--main-color);
+    color: white;
+    border:none;
+    border-radius: 5px;
+    cursor: transitiontransform 0.3s;
+ }
+ .btn:hover{
+    transform: scale(1.1);
+ }
+
+ 
+ 
+ .form{
+    margin: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    max-width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+ }
+ input[type="text"]
+ {
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+ }
+ input:focus{
+    border-color:var(--main-color);
+    outline: none;
+ }
+ .footer{
+    text-align: center;
+    padding: 1rem;
+    background-color:var(--main-color);
+    font-size: 0.9rem;
+    color: white;
+ }
+ @media(max-width:600px){
+    .hero h2{
+        font-size: 1.5rem;
+    }
+    .btn{
+        width: 100%;
+    }
+ }
+.feature-grid {
+  max-width: 2000px;
+  margin: 0 auto 60px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 30px;
+  padding: 0 20px;
+  
+}
+
+.feature {
+  background: linear-gradient(135deg, #ab6cdf, #df957a);
+  color: white;
+  padding: 10px 15px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(137, 56, 242, 0.9);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: default;
+  
+}
+
+.feature i {
+  font-size: 3.5rem;
+  margin-bottom: 15px;
+}
+
+.feature h3 {
+  margin-bottom: 12px;
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.feature p {
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.feature:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 10px 20px rgba(137, 56, 242, 0.9);
+}
